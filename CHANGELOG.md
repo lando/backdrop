@@ -1,6 +1,8 @@
 ## {{ UNRELEASED_VERSION }} - [{{ UNRELEASED_DATE }}]({{ UNRELEASED_LINK }})
 
-* Updated to [@lando/php@1.12.0](https://github.com/lando/php/releases/tag/v1.12.0) to enable mod_headers/mod_expires by default and fix xdebug log ownership
+* Updated to [@lando/php@1.12.0](https://github.com/lando/php/releases/tag/v1.12.0) to fix Xdebug log permissions after root builds and enable `mod_headers` and `mod_expires` by default on Apache
+* Fixed Composer installation failures during legacy `hirak/prestissimo` cleanup and fixed a `mysqldump` warning with MariaDB 11.4 and 11.8
+* Updated to [@lando/nginx@1.6.0](https://github.com/lando/nginx/releases/tag/v1.6.0) via `@lando/php` so Nginx workers can read PHP-created files as `www-data`
 * Fixed MySQL 8.2+ startup failure by replacing removed `expire_logs_days` with `binlog_expire_logs_seconds` [#95](https://github.com/lando/backdrop/issues/95)
 * Fixed `mysql:8` startup failure by using the MySQL 8 config instead of the 5.7 config
 * Fixed MySQL 8.4 startup failure by removing hardcoded `mysql_native_password` authentication [#95](https://github.com/lando/backdrop/issues/95)

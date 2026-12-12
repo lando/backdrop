@@ -1,5 +1,7 @@
 ## {{ UNRELEASED_VERSION }} - [{{ UNRELEASED_DATE }}]({{ UNRELEASED_LINK }})
 
+## v1.9.3 - [December 12, 2026](https://github.com/lando/backdrop/releases/tag/v1.9.3)
+
 * Updated to [@lando/php@1.13.0](https://github.com/lando/php/releases/tag/v1.13.0) to fix Xdebug log permissions after root builds and enable `mod_headers` and `mod_expires` by default on Apache
 * Fixed Composer installation failures during legacy `hirak/prestissimo` cleanup and fixed a `mysqldump` warning with MariaDB 11.4 and 11.8
 * Updated to [@lando/nginx@1.6.0](https://github.com/lando/nginx/releases/tag/v1.6.0) via `@lando/php` so Nginx workers can read PHP-created files as `www-data`

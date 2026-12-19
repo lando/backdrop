@@ -1,7 +1,7 @@
 {
   "name": "@lando/backdrop",
   "description": "A Lando plugin that provides a tight integration with Backdrop.",
-  "version": "1.9.3",
+  "version": "1.9.4",
   "author": "Mike Pirog @pirog",
   "license": "MIT",
   "repository": "lando/backdrop",
